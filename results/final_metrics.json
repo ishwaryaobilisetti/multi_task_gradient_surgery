@@ -1,0 +1,18 @@
+{
+  "baseline": {
+    "task_digit": {
+      "accuracy": 0.126
+    },
+    "task_parity": {
+      "accuracy": 0.513
+    }
+  },
+  "pcgrad": {
+    "task_digit": {
+      "accuracy": 0.3490000069141388
+    },
+    "task_parity": {
+      "accuracy": 0.8560000061988831
+    }
+  }
+}

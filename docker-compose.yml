@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  mtl-dashboard:
+    build: .
+    container_name: mtl_gradient_surgery
+    ports:
+      - "8501:8501"
+    volumes:
+      - .:/app
+    environment:
+      - PYTHONUNBUFFERED=1
+    env_file:
+      - .env.example # Use example for demo, or .env if it exists
+    restart: unless-stopped
